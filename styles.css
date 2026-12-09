@@ -157,7 +157,7 @@ button { font: inherit; color: inherit; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, rgba(10, 31, 52, .90) 0%, rgba(10, 31, 52, .78) 55%, rgba(10, 31, 52, .92) 100%);
+    linear-gradient(180deg, rgba(10, 31, 52, .86) 0%, rgba(10, 31, 52, .70) 52%, rgba(10, 31, 52, .90) 100%);
 }
 .hero-inner { color: #fff; }
 
@@ -504,8 +504,8 @@ button { font: inherit; color: inherit; }
   gap: 2px;
 }
 .area-list li:first-child {
-  background: rgba(255, 199, 44, .14);
-  border-color: rgba(255, 199, 44, .45);
+  background: rgba(255, 255, 255, .06);
+  border: 1.5px solid rgba(255, 199, 44, .6);
 }
 .area-list strong { font-size: 17px; font-weight: 800; color: #fff; letter-spacing: -.02em; }
 .area-list li:first-child strong { color: var(--accent); }
@@ -686,6 +686,13 @@ body.lb-open { overflow: hidden; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .g-item img { transition: none; }
+}
+
+/* ========================================
+   모바일 전용 미세 조정
+   ======================================== */
+@media (max-width: 639px) {
+  .area-list li:last-child:nth-child(odd) { grid-column: span 2; }
 }
 
 /* ========================================
