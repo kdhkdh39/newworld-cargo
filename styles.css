@@ -437,7 +437,7 @@ button { font: inherit; color: inherit; }
     radial-gradient(90% 120% at 80% 10%, rgba(255, 196, 0, .2) 0%, rgba(255, 196, 0, 0) 60%),
     linear-gradient(150deg, #173e63 0%, #071a30 100%);
 }
-.equip-graphic svg { width: 66%; color: var(--accent); margin-top: 4px; }
+.equip-graphic svg { width: 84%; color: var(--accent); margin-top: 4px; }
 .equip-tag {
   position: absolute;
   left: 12px; bottom: 12px;
@@ -979,6 +979,7 @@ body.lb-open { overflow: hidden; }
   .work-list li { font-size: 16.5px; }
 
   .equip-body { padding: 24px 24px 26px; }
+  .equip-graphic svg { width: 70%; }
   .equip-body h3 { font-size: 26px; }
   .equip-lead { font-size: 17.5px; }
   .equip-note { font-size: 16px; }
