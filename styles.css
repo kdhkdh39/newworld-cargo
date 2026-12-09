@@ -614,7 +614,7 @@ button { font: inherit; color: inherit; }
 }
 .area-list li:first-child {
   border-color: var(--accent);
-  background: rgba(255, 196, 0, .14);
+  border-width: 3px;
 }
 .area-list strong {
   font-size: 24px;
@@ -661,7 +661,7 @@ button { font: inherit; color: inherit; }
   display: grid; place-items: center;
   font-size: 15px;
   font-weight: 800;
-  background: #e5eefa;
+  background: #dcebfa;
   color: var(--navy);
   flex: 0 0 28px;
   margin-top: 1px;
